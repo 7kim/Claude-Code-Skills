@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-6-blueviolet" />
+  <img src="https://img.shields.io/badge/skills-7-blueviolet" />
   <img src="https://img.shields.io/badge/format-Claude%20Skill%20(SKILL.md)-2563EB" />
   <img src="https://img.shields.io/badge/license-MIT-green" />
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" />
@@ -31,6 +31,7 @@ This repo collects the skills below, each in its own folder with full documentat
 | 💡 | **[Brainstorm-to-Code](./brainstorm-to-code)** | Interactively brainstorms a topic and generates a Python class skeleton (attributes, getters/setters, method stubs) |
 | 🧠 | **[Agent_Brain](./brain-anatomy)** | A bio-inspired AI agent architecture that maps cerebral-cortex lobes onto orchestration modules — reference design + 10 UML diagrams |
 | 🔄 | **[Update GitHub Overview](./update-github-overview)** | Checks your GitHub repos and syncs your profile README's repo-count badge and Featured Projects section |
+| 🪞 | **[README Style Match](./readme-style-match)** | Restyles a project README to match an example README while preserving the target project's words, commands, facts, and components |
 | 🏗️ | **[Architecture Diagram](./architecture-diagram)** | Generates dark-themed, self-contained SVG/HTML architecture, cloud/infra, and microservice topology diagrams |
 | 📐 | **[System Analysis & Design](./system-analysis-and-design)** | Produces exam-quality SRS + system-design documents from a project idea, and audits existing codebases against CS principles with evidence-based scoring |
 
@@ -104,6 +105,22 @@ Projects entry unless you remember to hand-write one.
 with my repos"*, *"check if my profile README is out of date"*.
 
 ➡️ [Full documentation](./update-github-overview/README.md)
+
+---
+
+## 🪞 README Style Match
+
+Restyles a project README to match an example README's visual and structural
+style while preserving the target README's actual content.
+
+**Problem it solves:** README rewrites often accidentally change project facts,
+commands, sections, or claims when the user only wanted the document to look and
+feel like a better example.
+
+**Use it by saying:** *"make my README look like this example"*, *"copy this
+README style but keep my words"*, *"restyle README.md from README-example.md"*.
+
+➡️ [Full documentation](./readme-style-match/README.md)
 
 ---
 
