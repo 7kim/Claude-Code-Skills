@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-7-blueviolet" />
+  <img src="https://img.shields.io/badge/skills-33-blueviolet" />
   <img src="https://img.shields.io/badge/format-Claude%20Skill%20(SKILL.md)-2563EB" />
   <img src="https://img.shields.io/badge/license-MIT-green" />
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" />
@@ -155,6 +155,40 @@ Produces a complete, exam-quality System Requirements Specification (SRS) and sy
 ➡️ [Full documentation](./system-analysis-and-design/README.md)
 
 ---
+
+## Ticket and spec skills
+
+- [To Spec](./to-spec) turns an agreed discussion into a spec for the current project.
+- [To Tickets](./to-tickets) turns a plan or spec into tickets with dependencies. It supports the local `tickets` workflow and configured issue trackers.
+
+## VibeConsole skills
+
+These skills are for VibeConsole and its controller and agent workflows. They are distributed with the [original MIT notice](./LICENSE-VibeConsole).
+
+- [front-end](./front-end)
+- [vibeconsole](./vibeconsole)
+- [vibeconsole-add-controller](./vibeconsole-add-controller)
+- [vibeconsole-agents](./vibeconsole-agents)
+- [vibeconsole-ask-about](./vibeconsole-ask-about)
+- [vibeconsole-ask-family](./vibeconsole-ask-family)
+- [vibeconsole-ask-improve](./vibeconsole-ask-improve)
+- [vibeconsole-ask-map-agents](./vibeconsole-ask-map-agents)
+- [vibeconsole-ask-mappings](./vibeconsole-ask-mappings)
+- [vibeconsole-ask-preset](./vibeconsole-ask-preset)
+- [vibeconsole-ask-profile](./vibeconsole-ask-profile)
+- [vibeconsole-ask-prompt](./vibeconsole-ask-prompt)
+- [vibeconsole-ask-recommendations](./vibeconsole-ask-recommendations)
+- [vibeconsole-ask-sequence](./vibeconsole-ask-sequence)
+- [vibeconsole-ask-setup](./vibeconsole-ask-setup)
+- [vibeconsole-ask-setup-agents](./vibeconsole-ask-setup-agents)
+- [vibeconsole-doctor](./vibeconsole-doctor)
+- [vibeconsole-hardware-test](./vibeconsole-hardware-test)
+- [vibeconsole-lights](./vibeconsole-lights)
+- [vibeconsole-profiles](./vibeconsole-profiles)
+- [vibeconsole-recipes](./vibeconsole-recipes)
+- [vibeconsole-release](./vibeconsole-release)
+- [vibeconsole-safety-review](./vibeconsole-safety-review)
+- [vibeconsole-why-silent](./vibeconsole-why-silent)
 
 ## 🚀 Getting started
 
